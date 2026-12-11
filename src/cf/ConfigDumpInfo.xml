@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.АбонементыКлиентов" id="ee6d681d-a1c1-4dcd-99a0-a13a034c440b" configVersion="476a866fceaba34191d11737c32a8f1200000000">
+			<Metadata name="Catalog.АбонементыКлиентов.Attribute.ДатаНачала" id="05b2df1c-d0c4-4337-acf9-b97054907312"/>
+			<Metadata name="Catalog.АбонементыКлиентов.Attribute.ВидАбонемента" id="15f8ca97-1581-47de-ac03-e1460e1345da"/>
+			<Metadata name="Catalog.АбонементыКлиентов.Attribute.ДатаОкончания" id="6d94b469-9a51-4d03-8c3a-d135535bfab3"/>
+			<Metadata name="Catalog.АбонементыКлиентов.Attribute.КоличествоПосещений" id="7a6b33e6-d379-4a76-ad42-c05324e40ca8"/>
+			<Metadata name="Catalog.АбонементыКлиентов.Attribute.Клиент" id="fde12d25-a64f-4e3d-8bbc-f89c957f9d47"/>
+		</Metadata>
+		<Metadata name="Catalog.ВидыАбонементов" id="dbd9b390-8c67-4307-a9fe-796ba118a01d" configVersion="2e5386526aff114599cb674f687b07c000000000">
+			<Metadata name="Catalog.ВидыАбонементов.Attribute.КоличествоПосещений" id="0ce1c5dd-9eba-416e-a0b4-47aa1a875f17"/>
+			<Metadata name="Catalog.ВидыАбонементов.Attribute.Цена" id="9149d125-fdbb-42bb-92ea-8fd4da022150"/>
+			<Metadata name="Catalog.ВидыАбонементов.Attribute.СрокДействия" id="b20e7cef-0895-4e08-8388-789d3822ddb1"/>
+		</Metadata>
+		<Metadata name="Catalog.ВидыЗанятий" id="f09aafa2-d916-402b-bcaa-ea5f47dae764" configVersion="994ced384269204da99a6bed6e1b934500000000">
+			<Metadata name="Catalog.ВидыЗанятий.Attribute.Продолжительность" id="4c030dc6-e644-46dc-a35c-5b6ce7dba121"/>
+		</Metadata>
+		<Metadata name="Catalog.Залы" id="20ff487f-e284-45cd-9992-9da68ee8be93" configVersion="e25b24841adcc34aaf7a6ec4043f3c8e00000000">
+			<Metadata name="Catalog.Залы.Attribute.Вместимость" id="9b167e7e-6b95-4ee4-8bc4-775ba5923680"/>
+		</Metadata>
+		<Metadata name="Catalog.Клиенты" id="4fd655f7-144b-41f5-9813-6af881e031c6" configVersion="20cec8fdf84307428c6e6faa7faf9f9f00000000">
+			<Metadata name="Catalog.Клиенты.Attribute.ДатаРождения" id="55179384-1431-493d-b605-4ef39de818df"/>
+			<Metadata name="Catalog.Клиенты.Attribute.Телефон" id="dbc9275c-dbc3-4490-8bca-4bb05453bd55"/>
+			<Metadata name="Catalog.Клиенты.Attribute.Комментарий" id="eef8c9b4-ba7c-42fc-9423-875a8144ea61"/>
+		</Metadata>
+		<Metadata name="Catalog.Тренеры" id="fb234e68-edad-4285-a9bd-c753222c88a6" configVersion="6093c44109224340b3102971ca7df02d00000000">
+			<Metadata name="Catalog.Тренеры.Attribute.Специализация" id="66baa44e-ccbe-4be7-b69d-1459977b24b8"/>
+			<Metadata name="Catalog.Тренеры.Attribute.Телефон" id="ee109274-cc96-41be-9cda-7955345f8fc7"/>
+		</Metadata>
+		<Metadata name="Configuration.ФитнесКлуб" id="5d2f228b-e9c4-431b-b50c-3af12f8235d5" configVersion="87e84b2c378738408b05249837053b8000000000"/>
+		<Metadata name="Language.Русский" id="b697b357-ea80-4518-9724-af5383673482" configVersion="204a56eb6a6e0b41ba3eb9b63c28f54500000000"/>
+		<Metadata name="Subsystem.КлиентыИАбонементы" id="00537fb2-76ab-4472-b579-97d8258fb94f" configVersion="b4740ee731747c47a6ca6b512482923800000000"/>
+		<Metadata name="Subsystem.Отчеты" id="1d52f49b-6e6e-4107-9ff6-d70b9243297b" configVersion="2683093a4b53e1469b9c780dfc53c67c00000000"/>
+		<Metadata name="Subsystem.Посещения" id="43f8b737-f2ba-457c-a8c4-32142d0df8f9" configVersion="afde05c4b59f9c47b392a5268b5ddbb000000000"/>
+		<Metadata name="Subsystem.РасписаниеИЗаписи" id="c5ab8662-d18b-4925-98b3-0649ac337f0d" configVersion="f365cf5dbca9434298de15a8de22b71800000000"/>
+		<Metadata name="Subsystem.Справочники" id="9ea8bb41-ef26-42a6-b660-e781ffb0c8c8" configVersion="a2b7b7d7f7a8494aa9a470bb3acf3e4f00000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
