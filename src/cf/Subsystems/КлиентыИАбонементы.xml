@@ -20,6 +20,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыАбонементов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.АбонементыКлиентов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПродажаАбонемента</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ОстаткиПосещений</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ПродажиАбонементов</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
