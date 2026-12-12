@@ -261,6 +261,7 @@
 			<Catalog>ВидыЗанятий</Catalog>
 			<Catalog>ВидыАбонементов</Catalog>
 			<Catalog>АбонементыКлиентов</Catalog>
+			<Document>ПродажаАбонемента</Document>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
