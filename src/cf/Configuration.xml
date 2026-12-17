@@ -255,12 +255,21 @@
 			<Subsystem>Посещения</Subsystem>
 			<Subsystem>Отчеты</Subsystem>
 			<Subsystem>Справочники</Subsystem>
+			<CommonModule>УправлениеРасписанием</CommonModule>
 			<Catalog>Клиенты</Catalog>
 			<Catalog>Тренеры</Catalog>
 			<Catalog>Залы</Catalog>
 			<Catalog>ВидыЗанятий</Catalog>
 			<Catalog>ВидыАбонементов</Catalog>
 			<Catalog>АбонементыКлиентов</Catalog>
+			<Document>ПродажаАбонемента</Document>
+			<Document>ГрупповоеЗанятие</Document>
+			<Document>ЗаписьНаЗанятие</Document>
+			<Document>ОтменаЗаписи</Document>
+			<Enum>СостоянияЗанятий</Enum>
+			<InformationRegister>ЗаписиНаЗанятия</InformationRegister>
+			<AccumulationRegister>ОстаткиПосещений</AccumulationRegister>
+			<AccumulationRegister>ПродажиАбонементов</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
