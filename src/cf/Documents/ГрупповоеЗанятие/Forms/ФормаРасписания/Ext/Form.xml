@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Расписание занятий</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="Отборы" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отборы</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Horizontal</Group>
+			<Representation>None</Representation>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ОтборыРасширеннаяПодсказка" id="55"/>
+			<ChildItems>
+				<InputField name="ДатаС" id="5">
+					<DataPath>ДатаС</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>С даты</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаСКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="ДатаСПодсказка" id="7"/>
+					<Events>
+						<Event name="OnChange">ОтборИзменен</Event>
+					</Events>
+				</InputField>
+				<InputField name="ДатаПо" id="8">
+					<DataPath>ДатаПо</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>По дату</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаПоКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ДатаПоПодсказка" id="10"/>
+					<Events>
+						<Event name="OnChange">ОтборИзменен</Event>
+					</Events>
+				</InputField>
+				<InputField name="Вид" id="11">
+					<DataPath>Вид</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид занятия</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ВидКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="ВидПодсказка" id="13"/>
+					<Events>
+						<Event name="OnChange">ОтборИзменен</Event>
+					</Events>
+				</InputField>
+				<InputField name="Тренер" id="14">
+					<DataPath>Тренер</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тренер</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ТренерКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ТренерПодсказка" id="16"/>
+					<Events>
+						<Event name="OnChange">ОтборИзменен</Event>
+					</Events>
+				</InputField>
+				<InputField name="Зал" id="17">
+					<DataPath>Зал</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Зал</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ЗалКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ЗалПодсказка" id="19"/>
+					<Events>
+						<Event name="OnChange">ОтборИзменен</Event>
+					</Events>
+				</InputField>
+				<InputField name="Состояние" id="20">
+					<DataPath>Состояние</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состояние</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СостояниеКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="СостояниеПодсказка" id="22"/>
+					<Events>
+						<Event name="OnChange">ОтборИзменен</Event>
+					</Events>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<Table name="Список" id="30">
+			<ChangeRowOrder>false</ChangeRowOrder>
+			<DataPath>Список</DataPath>
+			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="31"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="32"/>
+			<ExtendedTooltip name="СписокПодсказка" id="33"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="56">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="57"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="58"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="59">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="60"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="61"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="62">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="63"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="64"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="СписокНачало" id="34">
+					<DataPath>Список.НачалоЗанятия</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Начало</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СписокНачалоМеню" id="35"/>
+					<ExtendedTooltip name="СписокНачалоПодсказка" id="36"/>
+				</LabelField>
+				<LabelField name="СписокОкончание" id="37">
+					<DataPath>Список.ОкончаниеЗанятия</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Окончание</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СписокОкончаниеМеню" id="38"/>
+					<ExtendedTooltip name="СписокОкончаниеПодсказка" id="39"/>
+				</LabelField>
+				<LabelField name="СписокВид" id="40">
+					<DataPath>Список.ВидЗанятия</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид занятия</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СписокВидМеню" id="41"/>
+					<ExtendedTooltip name="СписокВидПодсказка" id="42"/>
+				</LabelField>
+				<LabelField name="СписокТренер" id="43">
+					<DataPath>Список.Тренер</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Тренер</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СписокТренерМеню" id="44"/>
+					<ExtendedTooltip name="СписокТренерПодсказка" id="45"/>
+				</LabelField>
+				<LabelField name="СписокЗал" id="46">
+					<DataPath>Список.Зал</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Зал</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СписокЗалМеню" id="47"/>
+					<ExtendedTooltip name="СписокЗалПодсказка" id="48"/>
+				</LabelField>
+				<LabelField name="СписокЛимит" id="49">
+					<DataPath>Список.ЛимитУчастников</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Лимит</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СписокЛимитМеню" id="50"/>
+					<ExtendedTooltip name="СписокЛимитПодсказка" id="51"/>
+				</LabelField>
+				<LabelField name="СписокСостояние" id="52">
+					<DataPath>Список.Состояние</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Состояние</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СписокСостояниеМеню" id="53"/>
+					<ExtendedTooltip name="СписокСостояниеПодсказка" id="54"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>false</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<MainTable>Document.ГрупповоеЗанятие</MainTable>
+				<ListSettings/>
+			</Settings>
+		</Attribute>
+		<Attribute name="ДатаС" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>С даты</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ДатаПо" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>По дату</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:dateTime</v8:Type>
+				<v8:DateQualifiers>
+					<v8:DateFractions>Date</v8:DateFractions>
+				</v8:DateQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Вид" id="4">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид занятия</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЗанятий</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Тренер" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Тренер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Тренеры</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Зал" id="6">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Зал</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.Залы</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Состояние" id="7">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Состояние</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:EnumRef.СостоянияЗанятий</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>
