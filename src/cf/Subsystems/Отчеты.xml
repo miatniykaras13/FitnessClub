@@ -6,7 +6,7 @@
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Отчеты</v8:content>
+					<v8:content>Отчёты</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
@@ -15,7 +15,12 @@
 			<UseOneCommand>false</UseOneCommand>
 			<Explanation/>
 			<Picture/>
-			<Content/>
+			<Content>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.АбонементыКлиентов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.СписокУчастниковЗанятия</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.Посещаемость</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ПродажиАбонементов</xr:Item>
+			</Content>
 		</Properties>
 		<ChildObjects/>
 	</Subsystem>

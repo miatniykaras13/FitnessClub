@@ -268,6 +268,10 @@
 			<Document>ОтменаЗаписи</Document>
 			<Document>ПосещениеЗанятия</Document>
 			<Enum>СостоянияЗанятий</Enum>
+			<Report>АбонементыКлиентов</Report>
+			<Report>СписокУчастниковЗанятия</Report>
+			<Report>Посещаемость</Report>
+			<Report>ПродажиАбонементов</Report>
 			<InformationRegister>ЗаписиНаЗанятия</InformationRegister>
 			<AccumulationRegister>ОстаткиПосещений</AccumulationRegister>
 			<AccumulationRegister>ПродажиАбонементов</AccumulationRegister>
