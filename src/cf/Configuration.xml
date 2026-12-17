@@ -266,6 +266,7 @@
 			<Document>ГрупповоеЗанятие</Document>
 			<Document>ЗаписьНаЗанятие</Document>
 			<Document>ОтменаЗаписи</Document>
+			<Document>ПосещениеЗанятия</Document>
 			<Enum>СостоянияЗанятий</Enum>
 			<InformationRegister>ЗаписиНаЗанятия</InformationRegister>
 			<AccumulationRegister>ОстаткиПосещений</AccumulationRegister>

@@ -48,6 +48,7 @@
 		</InputField>
 		<InputField name="ДатаОкончания" id="16">
 			<DataPath>Объект.ДатаОкончания</DataPath>
+			<ReadOnly>true</ReadOnly>
 			<EditMode>EnterOnInput</EditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="ДатаОкончанияКонтекстноеМеню" id="17"/>
@@ -55,7 +56,6 @@
 		</InputField>
 		<InputField name="Цена" id="19">
 			<DataPath>Объект.Цена</DataPath>
-			<ReadOnly>true</ReadOnly>
 			<EditMode>EnterOnInput</EditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="ЦенаКонтекстноеМеню" id="20"/>
@@ -63,15 +63,16 @@
 		</InputField>
 		<InputField name="СрокДействия" id="22">
 			<DataPath>Объект.СрокДействия</DataPath>
-			<ReadOnly>true</ReadOnly>
 			<EditMode>EnterOnInput</EditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="СрокДействияКонтекстноеМеню" id="23"/>
 			<ExtendedTooltip name="СрокДействияРасширеннаяПодсказка" id="24"/>
+			<Events>
+				<Event name="OnChange">СрокДействияПриИзменении</Event>
+			</Events>
 		</InputField>
 		<InputField name="КоличествоПосещений" id="25">
 			<DataPath>Объект.КоличествоПосещений</DataPath>
-			<ReadOnly>true</ReadOnly>
 			<EditMode>EnterOnInput</EditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="КоличествоПосещенийКонтекстноеМеню" id="26"/>
