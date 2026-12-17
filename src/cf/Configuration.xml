@@ -261,6 +261,9 @@
 			<Catalog>ВидыЗанятий</Catalog>
 			<Catalog>ВидыАбонементов</Catalog>
 			<Catalog>АбонементыКлиентов</Catalog>
+			<Document>ПродажаАбонемента</Document>
+			<AccumulationRegister>ОстаткиПосещений</AccumulationRegister>
+			<AccumulationRegister>ПродажиАбонементов</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
